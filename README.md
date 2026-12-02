@@ -116,7 +116,7 @@ Needs Docker Desktop (on an 8 GB laptop, cap its memory first: [steps](docs/stag
 docker compose up --build
 ```
 
-Open <http://127.0.0.1:8000/>. "Try the sample enquiry" on the home page loads an invented enquiry. Never run `docker compose down -v`: it deletes the database.
+Open <http://127.0.0.1:8000/>. "Try the sample enquiry" on the home page loads an invented enquiry. `docker compose down -v` deletes the database and every enquiry: use it only to reset ([user guide](docs/USER-GUIDE.md#7-stop-start-again-reset)).
 
 Run the tests (Python 3.12 or later):
 
