@@ -2,6 +2,8 @@
 
 A web application for an estimating engineer who receives a customer enquiry for low-voltage switchgear: a specification PDF, a single-line drawing and a letter. It reads the files, finds the ratings, devices and quantities, cross-checks the files against each other, matches parts to a catalogue and builds a draft quote. Every value shows the file, page and text it came from. **Nothing is priced until a person approves the value**: the quote is built only from approved values and catalogue prices, never from a guess.
 
+New to the app? Start with the [first-time user guide](docs/USER-GUIDE.md).
+
 > **Disclaimer:** this is an independent personal project. It uses synthetic data only: every document, drawing, part code and price is invented. It is not affiliated with or endorsed by any company.
 
 ![Home page, dark theme](docs/images/home-dark.png)
