@@ -11,15 +11,15 @@ What it is not: a real pricing tool. It is a demo on made-up data, and nothing i
 ## 2. Quick start
 
 1. Install Docker Desktop and start it.
-2. Download the code (section 4, step 2).
-3. Open PowerShell in the code folder.
-4. Type `docker compose up --build` and wait for `Uvicorn running on http://0.0.0.0:8000`.
+2. Open PowerShell and download the code: `git clone https://github.com/Prhm93/switchgear-estimation-assistant.git`, then `cd switchgear-estimation-assistant`.
+3. Start the app: `docker compose up --build`.
+4. Wait for `Uvicorn running on http://0.0.0.0:8000` (about 2 minutes the first time).
 5. Open <http://127.0.0.1:8000/> and click **Try the sample enquiry**.
 
 ## 3. What you need
 
 - **Computer:** Windows 10 or 11 (Mac and Linux also work), 8 GB of memory is enough.
-- **Memory:** the app is capped at 384 MB and the database at 256 MB. On an 8 GB laptop, limit Docker to 3 GB ([steps](stage-0.md#cap-docker-and-wsl-memory)).
+- **Memory:** the app is capped at 384 MB and the database at 256 MB. On an 8 GB laptop, limit Docker to 3 GB ([steps](docs/stage-0.md#cap-docker-and-wsl-memory)).
 - **Free disk space:** at least 3 GB. Measured: app 0.8 GB, database 0.7 GB, build files 0.6 GB.
 - **Internet:** only for the first start (downloads). After that it works offline.
 - **GPU or model download:** not needed. Files are read with fixed rules and OCR (reading text from pictures).

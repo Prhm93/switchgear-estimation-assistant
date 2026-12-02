@@ -2,7 +2,15 @@
 
 A web application for an estimating engineer who receives a customer enquiry for low-voltage switchgear: a specification PDF, a single-line drawing and a letter. It reads the files, finds the ratings, devices and quantities, cross-checks the files against each other, matches parts to a catalogue and builds a draft quote. Every value shows the file, page and text it came from. **Nothing is priced until a person approves the value**: the quote is built only from approved values and catalogue prices, never from a guess.
 
-New to the app? Start with the [first-time user guide](docs/USER-GUIDE.md).
+## Try it in 5 minutes
+
+1. Install Docker Desktop and start it.
+2. Open PowerShell and download the code: `git clone https://github.com/Prhm93/switchgear-estimation-assistant.git`, then `cd switchgear-estimation-assistant`.
+3. Start the app: `docker compose up --build`.
+4. Wait for `Uvicorn running on http://0.0.0.0:8000` (about 2 minutes the first time).
+5. Open <http://127.0.0.1:8000/> and click **Try the sample enquiry**.
+
+New to Docker? Read the full step-by-step guide: [USER-GUIDE.md](USER-GUIDE.md)
 
 > **Disclaimer:** this is an independent personal project. It uses synthetic data only: every document, drawing, part code and price is invented. It is not affiliated with or endorsed by any company.
 
@@ -116,7 +124,7 @@ Needs Docker Desktop (on an 8 GB laptop, cap its memory first: [steps](docs/stag
 docker compose up --build
 ```
 
-Open <http://127.0.0.1:8000/>. "Try the sample enquiry" on the home page loads an invented enquiry. `docker compose down -v` deletes the database and every enquiry: use it only to reset ([user guide](docs/USER-GUIDE.md#7-stop-start-again-reset)).
+Open <http://127.0.0.1:8000/>. "Try the sample enquiry" on the home page loads an invented enquiry. `docker compose down -v` deletes the database and every enquiry: use it only to reset ([user guide](USER-GUIDE.md#7-stop-start-again-reset)).
 
 Run the tests (Python 3.12 or later):
 
